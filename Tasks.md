@@ -1,0 +1,23 @@
+## Классная работа
+
+1. Desktop/Java/ClassWorks/
+2. Компиляция javac Program.java
+3. Запуск java Program
+
+
+* /Task1
+
+Выполнить разворот массива.
+
+```
+class Program {
+	public static void main(String args[]) {
+		int array[] = {1, 6, 3, -1, 2, 4, 7, 8};
+
+		// ...
+
+		for (int i = 0; i < 8; i++) {
+			System.out.println(a[i] + " ");
+		}
+	}
+}
