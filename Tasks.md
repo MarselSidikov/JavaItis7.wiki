@@ -9,7 +9,7 @@
 
 Выполнить разворот массива.
 
-```
+```JAVA
 class Program {
 	public static void main(String args[]) {
 		int array[] = {1, 6, 3, -1, 2, 4, 7, 8};
