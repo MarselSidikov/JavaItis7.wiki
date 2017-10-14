@@ -52,6 +52,18 @@
 8) Вывести массив
 9) Выход
 ```
+
+* /Task5
+```
+Расчитать интеграл методом Симпсона. Проверить в Wolfram Alpha
+https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%A1%D0%B8%D0%BC%D0%BF%D1%81%D0%BE%D0%BD%D0%B0
+```
+
+### Установить
+* IntelliJ IDEA Community Edition
+* git bash https://git-scm.com/downloads
+* Зарегистрироваться на github.com и подтвердить email
+
 ## Литература
 
 1) Герберт Шилдт. Java 8. Полное руководство
