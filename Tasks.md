@@ -51,3 +51,28 @@ class Program {
 * /Task5
 
 Реализовать методо средних прямоугольников
+
+* /Task6
+
+Реализовать и проверить функции:
+
+```JAVA
+public static boolean isLetter(char c) {
+        return false;
+    }
+
+    public static boolean isDigit(char c) {
+        return false;
+    }
+
+    // ['2','3','1','6'] -> 2316
+    public static int parseNumber(char digits[]) {
+        return -1;
+    }
+    
+    // '1' -> 1
+    // '8' -> 8
+    public static int convertToIntFromDigit(char c) {
+        return -1;
+    }
+```
