@@ -81,6 +81,18 @@ https://ru.wikipedia.org/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%A1%
 4) Показать все списки
 5) Выход
 ```
+* /Task7
+```
+Описать класс Прямоугольник.
+Создать пять прямоугольников с разными характеристиками.
+У класса прямоугольник описать метод int area() - возвращает площадь.
+Создать массив прямоугольников:
+Rectangle a = new Ractangle(5, 6);
+Rectangle b = new Ractangle(5, 6);
+...
+Rectangle rectangles[] = {a, b, c, d, e};
+Отсортировать по возрастанию площади.
+```
 
 ### Установить
 * IntelliJ IDEA Community Edition
