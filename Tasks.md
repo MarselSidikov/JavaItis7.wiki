@@ -76,3 +76,11 @@ public static boolean isLetter(char c) {
         return -1;
     }
 ```
+
+
+* /Task7
+
+```
+Создать папку Tasks7, скопировать туда мой код.
+Реализовать сокращение дроби.
+```
