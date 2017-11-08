@@ -16,3 +16,17 @@
 ## Вопрос: Марсель, почему твой код всегда такой красивый?
 
 * Ответ: Сначала Ctrl + A, потом Ctrl + Alt + L.
+
+## Вопрос: Марсель, а что такое Spring?
+
+* Ответ: Это фреймворк - набор библиотек. Состоит из ОГРОМНОГО КОЛИЧЕСТВА .jar-файлов. Выделяют несколько модулей Spring:
+
+- Spring Core
+- Spring JDBC
+- Spring Context
+- Spring Beans
+- Spring AOP
+- Spring Web/MVC
+- Spring Security
+- Spring IO
+- Spring ... 
